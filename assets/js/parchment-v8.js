@@ -547,23 +547,26 @@
 
         // 1. 优先请求本站 visitor.php
         var visitorPhpDone = false;
+        var fallbackStarted = false;
         fetch('api/visitor.php')
             .then(function(res) { return res.json(); })
             .then(function(data) {
+                visitorPhpDone = true;
                 if (data && data.ip && data.ip !== '127.0.0.1') {
-                    visitorPhpDone = true;
                     updateAndShow(data.location, data.ip);
                 } else {
                     fallbackClient();
                 }
             })
             .catch(function() {
+                visitorPhpDone = true;
                 fallbackClient();
             });
 
         // 2. 客户端高可用备用方案 (若 1.6 秒后本站 visitor.php 未返回或失败)
         function fallbackClient() {
-            if (visitorPhpDone) return;
+            if (hasShown || fallbackStarted) return;
+            fallbackStarted = true;
             // 采用太平洋 IP 高可用 JSONP 接口 (全平台穿透跨域与拦截，直出真实省市)
             var script = document.createElement('script');
             window.__navIpCallback = function(data) {
