@@ -3,7 +3,7 @@
 ## 1. 项目概述
 本目录为小白个人全景导航站与站群索引总中心（官方主域名：`https://nav.21212121.xyz`，兼容域名：`https://a.21212121.xyz`）。
 - **定位**：全站核心入口与微服务聚合门户，基于 Anthropic Claude Code 官方文学极简与沉静典雅设计系统，全原生超链接 Bento 网格架构。
-- **技术栈**：HTML5 / CSS3 / 原生 Vanilla JS、Claude Design Tokens、PHP 8.5 访客分析、又拍云 CDN 加速。
+- **技术栈**：HTML5 / CSS3 / 原生 Vanilla JS、Claude Design Tokens、PHP 8.5 访客分析、多吉云 CDN 加速。
 - **自适应体系**：全面支持 Mobile / Tablet / Desktop 响应式视口适配，全站站群一键直达，0 像素横向滚动溢出。
 
 ## 2. 核心架构与文件规范

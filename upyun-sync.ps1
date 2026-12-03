@@ -18,7 +18,7 @@ param(
 $ErrorActionPreference = "Stop"
 $OutputEncoding = [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new()
 $ProjectRoot = $PSScriptRoot
-$PyScript = Join-Path $ProjectRoot "upyun-sync.py"
+$PyScript = Join-Path $ProjectRoot "dogyun.py"
 
 Write-Host "=========================================================" -ForegroundColor Cyan
 Write-Host " ☁️ 多吉云存储静态资产同步助手 (DogeCloud CDN Sync Tool)" -ForegroundColor Green
